@@ -20,7 +20,7 @@ public class ReporteResource {
     @Inject
     private ReporteService reporteService;
 
-    // Desde el navegador solo se pued ejecutar GET
+    // Desde el navegador solo se puede ejecutar GET
 
     // http://localhost:8080/reportes/porId
     // Con @PathParam("[nombre]") se envia los parametros

@@ -1,4 +1,4 @@
-package ec.edu.uce.application.service.interceptor;
+package ec.edu.uce.application.interceptor;
 
 import java.util.Arrays;
 
